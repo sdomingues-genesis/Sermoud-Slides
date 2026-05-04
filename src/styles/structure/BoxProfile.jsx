@@ -7,7 +7,7 @@ const BoxProfile = ({
     imageUrl = 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&h=200&fit=crop',
     imageSize = 96,
     imageBgColor, // não utilizado (bg da foto removido); mantido por compatibilidade
-    boxBgColor = 'bg-teal-700',
+    boxBgColor = 'bg-blue-500',
     title = 'Título',
     description = 'Descrição',
     titleColor = 'text-white',
@@ -23,7 +23,7 @@ const BoxProfile = ({
 
     return (
         <div
-            className={`${boxBgColor} ${rounded} border border-teal-500 w-full ${compact ? 'min-w-[220px]' : 'min-w-0'} flex flex-row items-center ${className}`}
+            className={`${boxBgColor} ${rounded} border border-blue-500 w-full ${compact ? 'min-w-[220px]' : 'min-w-0'} flex flex-row items-center ${className}`}
             style={{
                 paddingTop: `${padY}px`,
                 paddingBottom: `${padY}px`,

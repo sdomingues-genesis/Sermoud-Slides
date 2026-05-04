@@ -59,7 +59,7 @@ const Timer = () => {
     <div className="fixed top-4 left-4 bg-gray-900/90 backdrop-blur-sm rounded-lg border border-gray-700 p-4 z-50 shadow-xl">
       <div className="flex flex-col items-center gap-3">
         {/* Display do tempo */}
-        <div className="text-2xl font-mono text-teal-500 text-center">
+        <div className="text-2xl font-mono text-blue-500 text-center">
           {formatTime(time)}
         </div>
 
@@ -70,7 +70,7 @@ const Timer = () => {
             <Tooltip text={TooltipsTimer.play}>
               <button
                 onClick={handlePlay}
-                className="p-2 rounded-lg bg-teal-500/20 hover:bg-teal-500/30 text-teal-500 transition-colors duration-200"
+                className="p-2 rounded-lg bg-blue-500/20 hover:bg-blue-500/30 text-blue-500 transition-colors duration-200"
                 aria-label="Play"
               >
                 <Play size={20} fill="currentColor" />
@@ -80,7 +80,7 @@ const Timer = () => {
             <Tooltip text={TooltipsTimer.pause}>
               <button
                 onClick={handlePause}
-                className="p-2 rounded-lg bg-teal-500/20 hover:bg-teal-500/30 text-teal-500 transition-colors duration-200"
+                className="p-2 rounded-lg bg-blue-500/20 hover:bg-blue-500/30 text-blue-500 transition-colors duration-200"
                 aria-label="Pause"
               >
                 <Pause size={20} fill="currentColor" />

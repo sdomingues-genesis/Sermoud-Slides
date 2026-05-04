@@ -46,4 +46,4 @@ src/
 - Fundo preto com logo centralizada
 - Rodapé fixo com botões de controle (visual apenas)
 - Design responsivo
-- Cor primária: `teal-500`
+- Cor primária: `blue-500`

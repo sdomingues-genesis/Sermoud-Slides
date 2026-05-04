@@ -33,8 +33,8 @@ const SideView = () => {
               onClick={() => goToSlide(slide.index)}
               className={`aspect-video rounded-lg border-2 transition-colors duration-200 cursor-pointer overflow-hidden ${
                 currentSlide === slide.index
-                  ? 'border-teal-500'
-                  : 'border-gray-700 hover:border-teal-500'
+                  ? 'border-blue-500'
+                  : 'border-gray-700 hover:border-blue-500'
               }`}
             >
               <SlidePreview slideData={slide} />
@@ -62,8 +62,8 @@ const SideView = () => {
               onClick={() => goToSlide(slide.index)}
               className={`aspect-video rounded-lg border-2 transition-colors duration-200 cursor-pointer overflow-hidden ${
                 currentSlide === slide.index
-                  ? 'border-teal-500 ring-2 ring-teal-500/50'
-                  : 'border-gray-700 active:border-teal-500'
+                  ? 'border-blue-500 ring-2 ring-blue-500/50'
+                  : 'border-gray-700 active:border-blue-500'
               }`}
             >
               <SlidePreview slideData={slide} />

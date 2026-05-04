@@ -15,6 +15,7 @@ import RestMode from './components/RestMode';
 import FooterControls from './components/FooterControls';
 import SideView from './components/SideView';
 import PanHandler from './components/PanHandler';
+import { BG_SLIDES_URL } from './assets/branding';
 
 const AppContent = () => {
   const { isMinimized, toggleView } = useView();
@@ -154,7 +155,7 @@ const AppContent = () => {
           <div
             className="fixed bg-cover bg-center bg-no-repeat"
             style={{
-              backgroundImage: 'url(https://i.postimg.cc/6pfZgVJZ/SR-GN-Stage-Ge-Task-Integral.png)',
+              backgroundImage: `url(${BG_SLIDES_URL})`,
               inset: 0,
               zIndex: 0,
               filter: isBlurred ? 'blur(8px)' : 'none',

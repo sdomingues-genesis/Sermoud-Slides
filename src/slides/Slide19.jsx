@@ -1,29 +1,63 @@
 import React from 'react';
+import TitleHeader from '../styles/structure/TitleHeader';
+import BigBox from '../styles/structure/BigBox';
 import FadeIn from '../styles/animations/FadeIn';
-import { Heart } from 'lucide-react';
+import { PlayCircle, UserMinus, MessageSquare, ShoppingBag, ClipboardList } from 'lucide-react';
 
 const Slide19 = () => {
-  return (
-    <div className="w-full h-full relative overflow-hidden bg-transparent text-white p-4 flex flex-col min-h-[100vh]">
+  const cenarios = [
+    { text: 'Cliente indeciso', icon: UserMinus, color: 'bg-orange-600' },
+    { text: 'Cliente com objeção', icon: MessageSquare, color: 'bg-red-600' },
+    { text: 'Cliente pronto para comprar', icon: ShoppingBag, color: 'bg-green-600' },
+  ];
 
-      <div className="flex-1 overflow-y-auto w-full flex items-center justify-center py-4 md:py-0">
-        <FadeIn className="relative z-10 text-center w-full max-w-4xl">
-          <div className="p-4 md:p-12 border-y border-white/10 bg-white/5 backdrop-blur-sm">
-            <h1 className="text-2xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 uppercase tracking-tight text-white px-2">Obrigado!</h1>
-            <p className="text-sm md:text-lg lg:text-xl text-gray-300 font-light px-2 leading-relaxed">
-              Tecnologia bem aplicada não cria apenas sistemas.<br className="hidden md:block" />
-              Cria clareza, velocidade e crescimento sustentável.
+  const tarefas = [
+    'identificar o momento',
+    'usar técnica de fechamento',
+    'conduzir até a decisão',
+  ];
+
+  return (
+    <div
+      className="w-full h-full relative overflow-hidden bg-transparent text-white p-4 md:p-12"
+      style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}
+    >
+      <TitleHeader title="EXERCÍCIO PRÁTICO" hasBg={true} boxBgColor="bg-purple-900/60" />
+      <div className="overflow-y-auto w-full flex items-center justify-center py-4 md:py-0 flex-1">
+        <FadeIn duration={800} className="relative z-10 w-full max-w-4xl px-4 flex flex-col items-center gap-8">
+          <div className="flex flex-col items-center gap-2 w-full">
+            <p className="text-center text-base md:text-lg font-semibold text-purple-100 uppercase tracking-wide">
+              Simulação:
             </p>
           </div>
-          <p className="text-gray-400 font-light text-sm md:text-base mt-4 md:mt-6">Sanjay Raynsford | Conectando Marketing, Tecnologia & Inovação</p>
-        </FadeIn>
-      </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+            {cenarios.map((cenario, index) => (
+              <BigBox key={index} className="p-8 flex flex-col items-center text-center gap-6 border-purple-500/30 bg-purple-900/10 hover:bg-purple-900/20 transition-all">
+                <div className={`p-4 ${cenario.color} rounded-2xl shadow-lg`}>
+                  <cenario.icon className="text-white" size={32} />
+                </div>
+                <p className="text-xl font-medium text-gray-100">{cenario.text}</p>
+              </BigBox>
+            ))}
+          </div>
 
-      <div className="flex-shrink-0 pt-4 md:pt-6 pb-2 md:pb-4 flex justify-center">
-        <p className="text-white font-light text-xs md:text-sm flex items-center justify-center gap-1.5">
-          <Heart className="w-3.5 h-3.5 md:w-4 md:h-4 text-teal-400 fill-teal-400" />
-          Feito com GêSlides
-        </p>
+          <BigBox className="p-8 w-full border-purple-500/30 bg-purple-900/15 flex flex-col md:flex-row items-start gap-6">
+            <div className="shrink-0 p-3 bg-purple-600 rounded-xl">
+              <ClipboardList className="text-white" size={28} />
+            </div>
+            <div className="flex-1 space-y-4">
+              <p className="text-lg md:text-xl font-bold text-purple-200 uppercase tracking-wide">
+                Cada vendedor precisa:
+              </p>
+              <ul className="space-y-2 text-base md:text-lg font-light text-gray-100 list-disc list-inside">
+                {tarefas.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          </BigBox>
+        </FadeIn>
       </div>
     </div>
   );

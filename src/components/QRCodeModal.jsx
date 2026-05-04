@@ -227,7 +227,7 @@ const QRCodeModal = ({ isOpen, onClose }) => {
           <div className="flex gap-3">
             <button
               onClick={handleCopy}
-              className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-teal-500 hover:bg-teal-600 text-white rounded-lg transition-colors font-medium"
+              className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-blue-500 hover:bg-blue-500 text-white rounded-lg transition-colors font-medium"
             >
               {copied ? (
                 <>
@@ -243,7 +243,7 @@ const QRCodeModal = ({ isOpen, onClose }) => {
             </button>
             <button
               onClick={handleExport}
-              className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-teal-500 hover:bg-teal-600 text-white rounded-lg transition-colors font-medium"
+              className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-blue-500 hover:bg-blue-500 text-white rounded-lg transition-colors font-medium"
             >
               <Download size={20} />
               <span>Exportar</span>

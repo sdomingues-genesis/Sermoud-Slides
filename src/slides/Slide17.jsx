@@ -1,36 +1,41 @@
 import React from 'react';
 import TitleHeader from '../styles/structure/TitleHeader';
-import BoxIconTitle from '../styles/structure/BoxIconTitle';
-import SlideIn from '../styles/animations/SlideIn';
-import { UserPlus } from 'lucide-react';
-
-const items = [
-  'Reuniões 1:1 semanais.',
-  'Microtreinamentos técnicos e operacionais.',
-  'Feedback estruturado por entrega e evolução contínua.',
-  'Avaliação de intercâmbio de aprendizados com o núcleo de Criação.',
-];
+import BigBox from '../styles/structure/BigBox';
+import FadeIn from '../styles/animations/FadeIn';
+import BoxIcon from '../styles/structure/BoxIcon';
+import { Sparkles, CheckCircle } from 'lucide-react';
 
 const Slide17 = () => {
+  const frases = [
+    '“Esse resolve exatamente o seu problema.”',
+    '“É o melhor custo-benefício pra você.”',
+    '“Pode levar tranquilo.”',
+    '“Se fosse pra mim, eu levaria esse.”',
+  ];
+
   return (
-    <div className="w-full h-full relative overflow-hidden bg-transparent text-white p-4 md:p-12" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-      <div className="flex-1 flex flex-col items-center justify-center relative z-10 w-full max-w-3xl mx-auto overflow-y-auto py-4 md:py-0">
-        <div className="w-full flex justify-center mb-6 md:mb-8">
-          <TitleHeader title="Etapa 10" />
-        </div>
-        <SlideIn direction="up" className="w-full">
-          <div className="flex justify-center mb-4 md:mb-6">
-            <BoxIconTitle icon={UserPlus} title="Crescimento do Assistente (Bruno)" iconColor="text-white" iconBgColor="bg-teal-600" iconSize={36} iconSizeMobile={30} />
-          </div>
-          <div className="space-y-4">
-            {items.map((text, i) => (
-              <SlideIn key={i} direction="left" delay={200 + i * 100} className="flex items-center gap-3 md:gap-4 p-3 md:p-4 rounded-2xl bg-white/5 border-l-4 border-l-teal-500 hover:bg-white/10 transition-colors">
-                <span className="w-6 h-6 md:w-8 md:h-8 rounded-full bg-teal-500/30 flex items-center justify-center text-teal-300 font-bold text-sm flex-shrink-0">{i + 1}</span>
-                <p className="text-sm md:text-lg font-light text-gray-200">{text}</p>
-              </SlideIn>
+    <div
+      className="w-full h-full relative overflow-hidden bg-transparent text-white p-4 md:p-12"
+      style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}
+    >
+      <TitleHeader title="FRASES PODEROSAS" hasBg={true} />
+      <div className="overflow-y-auto w-full flex items-center justify-center py-4 md:py-0 flex-1">
+        <FadeIn duration={800} className="relative z-10 w-full max-w-4xl px-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {frases.map((frase, index) => (
+              <BigBox key={index} className="p-6 flex flex-col gap-4 border-blue-500/30 bg-blue-500/10 hover:bg-blue-500/20 transition-all relative group">
+                <Sparkles className="absolute top-4 right-4 text-blue-500/20 group-hover:text-blue-500/40 transition-colors" size={24} />
+                <div className="flex items-center gap-3">
+                  <CheckCircle className="text-blue-500" size={20} />
+                  <span className="text-blue-500 font-bold uppercase text-xs tracking-widest">Impacto</span>
+                </div>
+                <p className="text-xl font-light text-white italic leading-relaxed">
+                  {frase}
+                </p>
+              </BigBox>
             ))}
           </div>
-        </SlideIn>
+        </FadeIn>
       </div>
     </div>
   );

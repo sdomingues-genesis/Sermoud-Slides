@@ -2,8 +2,8 @@ const BoxTopIcon = ({
     icon: IconComponent = null,
     iconSize = 32,
     iconColor = 'text-white',
-    iconBgColor = 'bg-teal-600',
-    boxBgColor = 'bg-teal-700',
+    iconBgColor = 'bg-blue-500',
+    boxBgColor = 'bg-blue-500',
     title = 'Título',
     description = 'Descrição',
     titleColor = 'text-white',
@@ -34,7 +34,7 @@ const BoxTopIcon = ({
 
             {/* BigBox com cor 100% (sem transparência) */}
             <div
-                className={`${boxBgColor} rounded-3xl border border-teal-500 w-full`}
+                className={`${boxBgColor} rounded-3xl border border-blue-500 w-full`}
                 style={{
                     paddingTop: `${circleSize / 2 + 24}px`, // Padding top para acomodar o círculo
                     paddingBottom: '32px',

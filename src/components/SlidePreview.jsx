@@ -1,3 +1,5 @@
+import { BG_SLIDES_URL } from '../assets/branding';
+
 const SlidePreview = ({ slideData }) => {
   // Função para renderizar o componente do slide
   const renderSlideComponent = () => {
@@ -19,7 +21,7 @@ const SlidePreview = ({ slideData }) => {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: 'url(https://i.postimg.cc/6pfZgVJZ/SR-GN-Stage-Ge-Task-Integral.png)',
+          backgroundImage: `url(${BG_SLIDES_URL})`,
           zIndex: 0,
         }}
       />

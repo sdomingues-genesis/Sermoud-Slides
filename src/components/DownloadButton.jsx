@@ -100,8 +100,8 @@ const DownloadButton = ({ isFooterVisible, isMobile = false }) => {
         disabled={isGeneratingPDF || isGeneratingTXT}
         className={`${isMobile ? 'p-2' : 'p-3'} rounded-lg bg-gray-800/50 transition-colors duration-200 flex items-center gap-2 ${
           isGeneratingPDF || isGeneratingTXT
-            ? 'text-teal-500 cursor-wait'
-            : 'hover:bg-teal-500/20 text-gray-300 hover:text-teal-500'
+            ? 'text-blue-500 cursor-wait'
+            : 'hover:bg-blue-500/20 text-gray-300 hover:text-blue-500'
         }`}
         aria-label={isGeneratingPDF ? 'Gerando PDF...' : isGeneratingTXT ? 'Gerando TXT...' : 'Baixar apresentação'}
       >
@@ -125,7 +125,7 @@ const DownloadButton = ({ isFooterVisible, isMobile = false }) => {
             className={`w-full px-4 py-3 flex items-center gap-3 text-left transition-colors duration-200 ${
               isGeneratingPDF
                 ? 'text-gray-500 cursor-not-allowed'
-                : 'text-gray-300 hover:bg-teal-500/20 hover:text-teal-500'
+                : 'text-gray-300 hover:bg-blue-500/20 hover:text-blue-500'
             }`}
           >
             {isGeneratingPDF ? (
@@ -153,7 +153,7 @@ const DownloadButton = ({ isFooterVisible, isMobile = false }) => {
             className={`w-full px-4 py-3 flex items-center gap-3 text-left transition-colors duration-200 ${
               isGeneratingTXT
                 ? 'text-gray-500 cursor-not-allowed'
-                : 'text-gray-300 hover:bg-teal-500/20 hover:text-teal-500'
+                : 'text-gray-300 hover:bg-blue-500/20 hover:text-blue-500'
             }`}
           >
             {isGeneratingTXT ? (

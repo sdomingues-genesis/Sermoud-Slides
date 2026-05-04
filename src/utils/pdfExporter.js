@@ -2,6 +2,7 @@ import jsPDF from 'jspdf';
 import html2canvas from 'html2canvas';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import { BG_SLIDES_URL } from '../assets/branding';
 
 // Importa dinamicamente todos os arquivos de slide
 const slideModules = import.meta.glob('../slides/*.jsx', { eager: true });
@@ -13,10 +14,13 @@ const getAllSlides = () => {
   Object.keys(slideModules).forEach(path => {
     // Extrai o nome do arquivo do path (ex: ../slides/Slide16.jsx -> Slide16.jsx)
     const fileName = path.split('/').pop();
-    const match = fileName.match(/(?:slide|Slide)(\d+)\.jsx$/i);
+    const match = fileName.match(/(?:slide|Slide)(\d+)([a-z])?\.jsx$/i);
     
     if (match) {
-      const originalNumber = parseInt(match[1], 10);
+      const base = parseInt(match[1], 10);
+      const suffix = (match[2] || '').toLowerCase();
+      const suffixOrder = suffix.length === 0 ? 0 : suffix.charCodeAt(0) - 96;
+      const originalNumber = base * 1000 + suffixOrder;
       const module = slideModules[path];
       const SlideComponent = module.default;
       
@@ -114,7 +118,7 @@ export const exportSlidesToPDF = async (onProgress) => {
     }
     
     // Pré-carrega a imagem de background uma vez
-    const backgroundImageUrl = 'https://i.postimg.cc/6pfZgVJZ/SR-GN-Stage-Ge-Task-Integral.png';
+    const backgroundImageUrl = BG_SLIDES_URL;
     try {
       await preloadBackgroundImage(backgroundImageUrl);
     } catch (error) {

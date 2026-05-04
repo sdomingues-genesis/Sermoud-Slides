@@ -52,7 +52,7 @@ const EmbedLinkModal = ({ isOpen, onClose, url, title = 'Aplicação' }) => {
       aria-label={`Incorporado: ${title}`}
     >
       <div
-        className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl border-2 border-teal-500/50 bg-gray-900"
+        className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl border-2 border-blue-500/50 bg-gray-900"
         style={{
           maxWidth: isMobile ? 'calc(100vw - 16px)' : 'calc(100vw - 160px)',
           maxHeight: isMobile ? 'calc(100vh - 16px)' : 'calc(100vh - 160px)',
@@ -64,14 +64,14 @@ const EmbedLinkModal = ({ isOpen, onClose, url, title = 'Aplicação' }) => {
             href={url}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1.5 px-3 py-2 rounded-lg bg-black/60 hover:bg-black/80 text-white hover:text-teal-300 transition-colors border border-white/20 text-sm"
+            className="flex items-center gap-1.5 px-3 py-2 rounded-lg bg-black/60 hover:bg-black/80 text-white hover:text-blue-500 transition-colors border border-white/20 text-sm"
           >
             <ExternalLink size={16} />
             Abrir em nova aba
           </a>
           <button
             onClick={onClose}
-            className="p-2 rounded-full bg-black/60 hover:bg-black/80 text-white hover:text-teal-300 transition-colors border border-white/20"
+            className="p-2 rounded-full bg-black/60 hover:bg-black/80 text-white hover:text-blue-500 transition-colors border border-white/20"
             aria-label="Fechar"
           >
             <X size={22} />

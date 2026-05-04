@@ -11,8 +11,8 @@ export default {
       },
       colors: {
         primary: {
-          DEFAULT: '#14b8a6', // teal-500
-          500: '#14b8a6',
+          DEFAULT: '#3b82f6', // blue-500
+          500: '#3b82f6',
         },
       },
       animation: {

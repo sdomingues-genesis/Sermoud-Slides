@@ -11,10 +11,13 @@ const getAllSlides = () => {
   Object.keys(slideModules).forEach(path => {
     // Extrai o nome do arquivo do path (ex: ../slides/Slide16.jsx -> Slide16.jsx)
     const fileName = path.split('/').pop();
-    const match = fileName.match(/(?:slide|Slide)(\d+)\.jsx$/i);
+    const match = fileName.match(/(?:slide|Slide)(\d+)([a-z])?\.jsx$/i);
     
     if (match) {
-      const originalNumber = parseInt(match[1], 10);
+      const base = parseInt(match[1], 10);
+      const suffix = (match[2] || '').toLowerCase();
+      const suffixOrder = suffix.length === 0 ? 0 : suffix.charCodeAt(0) - 96;
+      const originalNumber = base * 1000 + suffixOrder;
       const module = slideModules[path];
       const SlideComponent = module.default;
       

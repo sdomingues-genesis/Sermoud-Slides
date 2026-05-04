@@ -1,35 +1,46 @@
 import React from 'react';
 import TitleHeader from '../styles/structure/TitleHeader';
+import BigBox from '../styles/structure/BigBox';
+import FadeIn from '../styles/animations/FadeIn';
 import BoxIconTitle from '../styles/structure/BoxIconTitle';
-import SlideIn from '../styles/animations/SlideIn';
-import { Lightbulb } from 'lucide-react';
-
-const items = [
-  'Avaliação de métodos mais eficientes de captação e qualificação de leads.',
-  'Ajustes e evolução no desenvolvimento web visando melhor performance de campanhas.',
-  'Testes controlados de novas estratégias de tráfego e conversão.',
-];
+import { Split } from 'lucide-react';
 
 const Slide11 = () => {
   return (
-    <div className="w-full h-full relative overflow-hidden bg-transparent text-white p-4 md:p-12" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-      <div className="flex-1 flex flex-col items-center justify-center relative z-10 w-full max-w-3xl mx-auto overflow-y-auto py-4 md:py-0">
-        <div className="w-full flex justify-center mb-6 md:mb-8">
-          <TitleHeader title="Etapa 4" />
-        </div>
-        <SlideIn direction="up" className="w-full">
-          <div className="flex justify-center mb-4 md:mb-6">
-            <BoxIconTitle icon={Lightbulb} title="Estudo de novas abordagens de campanhas" iconColor="text-white" iconBgColor="bg-teal-600" iconSize={36} iconSizeMobile={30} />
+    <div
+      className="w-full h-full relative overflow-hidden bg-transparent text-white p-4 md:p-12"
+      style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}
+    >
+      <TitleHeader title="TÉCNICAS DE FECHAMENTO" hasBg={true} />
+      <div className="overflow-y-auto w-full flex items-center justify-center py-4 md:py-0 flex-1">
+        <FadeIn duration={800} className="relative z-10 w-full max-w-3xl px-4 flex flex-col items-center gap-10">
+          <BoxIconTitle 
+            icon={Split} 
+            title="FECHAMENTO POR OPÇÃO" 
+            iconBgColor="bg-purple-600"
+            className="w-full md:w-2/3"
+          />
+
+          <span className="inline-flex rounded-full border border-purple-400/55 bg-purple-500/20 px-4 py-2 text-[10px] md:text-xs font-bold uppercase tracking-widest text-purple-100">
+            Para cliente indeciso
+          </span>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
+            <BigBox className="p-8 border-purple-500/30 bg-purple-900/10 flex items-center justify-center text-center">
+              <p className="text-xl md:text-2xl font-light text-white italic">“Prefere esse ou esse?”</p>
+            </BigBox>
+            
+            <BigBox className="p-8 border-purple-500/30 bg-purple-900/10 flex items-center justify-center text-center">
+              <p className="text-xl md:text-2xl font-light text-white italic">“Você quer o básico ou o mais completo?”</p>
+            </BigBox>
           </div>
-          <div className="space-y-4">
-            {items.map((text, i) => (
-              <SlideIn key={i} direction="left" delay={200 + i * 100} className="flex items-center gap-3 md:gap-4 p-3 md:p-4 rounded-2xl bg-white/5 border-l-4 border-l-teal-500 hover:bg-white/10 transition-colors">
-                <span className="w-6 h-6 md:w-8 md:h-8 rounded-full bg-teal-500/30 flex items-center justify-center text-teal-300 font-bold text-sm flex-shrink-0">{i + 1}</span>
-                <p className="text-sm md:text-lg font-light text-gray-200">{text}</p>
-              </SlideIn>
-            ))}
-          </div>
-        </SlideIn>
+
+          <BigBox className="p-6 md:p-8 border-purple-500/30 bg-purple-900/20 w-full text-center">
+            <p className="text-base md:text-xl font-light text-gray-100 leading-relaxed">
+              Aqui você tira o &quot;se vai comprar&quot; e leva para &quot;qual vai escolher&quot;
+            </p>
+          </BigBox>
+        </FadeIn>
       </div>
     </div>
   );

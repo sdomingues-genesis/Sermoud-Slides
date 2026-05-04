@@ -1,2 +1,2 @@
 // Tokens de design
-export const PRIMARY_COLOR = 'teal-500';
+export const PRIMARY_COLOR = 'blue-500';

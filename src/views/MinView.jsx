@@ -1,4 +1,5 @@
 import { useEffects } from '../context/EffectsContext';
+import { LOGO_URL } from '../assets/branding';
 
 const MinView = () => {
   const { isBlurred } = useEffects();
@@ -7,8 +8,8 @@ const MinView = () => {
     <div className="min-h-screen bg-black flex items-center justify-center">
       <div className={`flex items-center justify-center ${isBlurred ? 'blur-sm transition-all duration-300' : 'transition-all duration-300'}`}>
         <img
-          src="https://i.postimg.cc/hvXF90RG/logotipo-genesis-branco.png"
-          alt="Logo Genesis"
+          src={LOGO_URL}
+          alt="Logo"
           className="max-w-[240px] max-h-[240px] object-contain"
         />
       </div>

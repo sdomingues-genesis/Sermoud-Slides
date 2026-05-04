@@ -3,7 +3,7 @@ import { useState, useRef, useEffect } from 'react';
 /**
  * Componente LightHover - Spotlight Effect
  * Adiciona um efeito de brilho arredondado que segue o cursor do mouse dentro do elemento.
- * Adaptado para o projeto: luz em teal-500 (#14b8a6).
+ * Adaptado para o projeto: luz em blue-500 (#3b82f6).
  *
  * @param {React.ReactNode} children - Elementos filhos que terão o efeito de spotlight
  * @param {string} className - Classes CSS adicionais para o container
@@ -16,8 +16,8 @@ function LightHover({ children, className = '', size = 200, blur = 20 }) {
     const containerRef = useRef(null);
     const rafId = useRef(null);
 
-    // teal-500: rgb(20, 184, 166)
-    const tealGlow = 'radial-gradient(circle, rgba(20, 184, 166, 0.5) 0%, rgba(20, 184, 166, 0.25) 40%, transparent 70%)';
+    // blue-500: rgb(59, 130, 246)
+    const blueGlow = 'radial-gradient(circle, rgba(59, 130, 246, 0.5) 0%, rgba(59, 130, 246, 0.25) 40%, transparent 70%)';
 
     const handleMouseMove = (e) => {
         if (!containerRef.current) return;
@@ -71,7 +71,7 @@ function LightHover({ children, className = '', size = 200, blur = 20 }) {
                         width: `${size}px`,
                         height: `${size}px`,
                         transform: 'translate(-50%, -50%)',
-                        background: tealGlow,
+                        background: blueGlow,
                         filter: `blur(${blur}px)`,
                         zIndex: 1,
                     }}

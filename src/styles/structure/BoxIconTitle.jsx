@@ -6,8 +6,8 @@ const BoxIconTitle = ({
   title = 'Título',
   iconSize = 50,
   iconSizeMobile,
-  iconBgColor = 'bg-teal-600',
-  iconColor = 'text-teal-500',
+  iconBgColor = 'bg-blue-500',
+  iconColor = 'text-white',
   boxBgColor = 'bg-gradient-to-r from-gray-900/80 to-gray-800/80',
   titleColor = 'text-white',
   className = ''

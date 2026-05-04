@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 /**
  * Componente HoverGlow - Aplica efeito de brilho no hover
- * @param {string} color - Cor do brilho (padrão: rgba(20, 184, 166, 0.8) - teal-500)
+ * @param {string} color - Cor do brilho (padrão: rgba(20, 184, 166, 0.8) - blue-500)
  * @param {string} transition - Duração da transição (padrão: '0.3s ease')
  * @param {React.ReactNode} children - Elementos a serem animados
  * @param {string} className - Classes CSS adicionais

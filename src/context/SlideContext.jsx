@@ -5,6 +5,16 @@ const SlideContext = createContext();
 // Importa dinamicamente todos os arquivos de slide
 const slideModules = import.meta.glob('../slides/*.jsx', { eager: true });
 
+// Ordenação: … Slide38a–d, Slide39 … (sufixo a–z após o número; não usar Slide38.jsx sem sufixo — ordena antes de 38a)
+const slideFileSortKey = (fileName) => {
+  const match = fileName.match(/(?:slide|Slide)(\d+)([a-z])?\.jsx$/i);
+  if (!match) return Number.MAX_SAFE_INTEGER;
+  const base = parseInt(match[1], 10);
+  const suffix = (match[2] || '').toLowerCase();
+  const suffixOrder = suffix.length === 0 ? 0 : suffix.charCodeAt(0) - 96;
+  return base * 1000 + suffixOrder;
+};
+
 // Cria uma lista ordenada numericamente de todos os slides existentes
 // Retorna array de objetos: { index: número sequencial (1,2,3...), fileName: nome do arquivo, component: componente React, originalNumber: número original }
 const getOrderedSlides = () => {
@@ -13,10 +23,10 @@ const getOrderedSlides = () => {
   Object.keys(slideModules).forEach(path => {
     // Extrai o nome do arquivo do path (ex: ../slides/Slide16.jsx -> Slide16.jsx)
     const fileName = path.split('/').pop();
-    const match = fileName.match(/(?:slide|Slide)(\d+)\.jsx$/i);
+    const match = fileName.match(/(?:slide|Slide)(\d+)([a-z])?\.jsx$/i);
     
     if (match) {
-      const originalNumber = parseInt(match[1], 10);
+      const originalNumber = slideFileSortKey(fileName);
       const component = slideModules[path].default;
       
       if (component) {
@@ -29,7 +39,7 @@ const getOrderedSlides = () => {
     }
   });
   
-  // Ordena numericamente pelo número do slide (1, 2, 3, ...)
+  // Ordena pelo número base + sufixo (ex.: 37, 37a, 37b, 38)
   slides.sort((a, b) => a.originalNumber - b.originalNumber);
   
   // Adiciona índice sequencial (1, 2, 3, ...)

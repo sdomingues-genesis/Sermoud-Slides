@@ -191,10 +191,10 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
           onMouseEnter={handleMouseEnter}
           onMouseLeave={handleMouseLeave}
         >
-          {/* Barra de progresso com gradiente teal-500 */}
+          {/* Barra de progresso com gradiente blue-500 */}
           <div className="absolute top-0 left-0 right-0 h-1 bg-gray-800/50">
             <div 
-              className="h-full bg-gradient-to-r from-teal-500 via-teal-400 to-teal-500 transition-all duration-300 ease-out"
+              className="h-full bg-gradient-to-r from-blue-500 via-blue-500 to-blue-500 transition-all duration-300 ease-out"
               style={{ width: `${progressPercentage}%` }}
             ></div>
           </div>
@@ -210,7 +210,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                     disabled={!canGoPrevious}
                     className={`p-3 rounded-lg transition-colors duration-200 ${
                       canGoPrevious
-                        ? 'bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500'
+                        ? 'bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500'
                         : 'bg-gray-800/30 text-gray-500 cursor-not-allowed opacity-50'
                     }`}
                     aria-label="Voltar"
@@ -224,7 +224,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                 <button
                   type="button"
                   onClick={handlePlayClick}
-                  className={`rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors duration-200 ${
+                  className={`rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors duration-200 ${
                     currentSlide === null ? 'p-3' : 'px-4 py-3'
                   }`}
                   aria-label={currentSlide === null ? "Iniciar apresentação" : "Voltar para home"}
@@ -245,7 +245,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                     disabled={!canGoNext}
                     className={`p-3 rounded-lg transition-colors duration-200 ${
                       canGoNext
-                        ? 'bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500'
+                        ? 'bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500'
                         : 'bg-gray-800/30 text-gray-500 cursor-not-allowed opacity-50'
                     }`}
                     aria-label="Avançar"
@@ -275,7 +275,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                   <button
                     type="button"
                     onClick={() => setIsZoomPopupOpen(!isZoomPopupOpen)}
-                    className="p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors duration-200"
+                    className="p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors duration-200"
                     aria-label="Zoom"
                   >
                     <ZoomIn size={24} />
@@ -292,7 +292,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                 <button
                   type="button"
                   onClick={toggleTimer}
-                  className="p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors duration-200"
+                  className="p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors duration-200"
                   aria-label="Cronômetro"
                 >
                   <TimerIcon size={24} />
@@ -304,7 +304,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                   <button
                     type="button"
                     onClick={() => setIsKeyboardPopupOpen(!isKeyboardPopupOpen)}
-                    className="p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors duration-200"
+                    className="p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors duration-200"
                     aria-label="Teclado"
                   >
                     <Keyboard size={24} />
@@ -325,7 +325,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                   type="button"
                   name="sideviewbutton"
                   onClick={toggleView}
-                  className="p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors duration-200"
+                  className="p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors duration-200"
                   aria-label={isMinimized ? "Fechar miniaturas" : "Abrir miniaturas"}
                 >
                   <GalleryVertical size={24} />
@@ -336,7 +336,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                 <button
                   type="button"
                   onClick={() => toggleFullscreen?.()}
-                  className="p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors duration-200"
+                  className="p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors duration-200"
                   aria-label={isFullscreen ? "Sair do modo tela cheia" : "Apresentar em tela cheia"}
                 >
                   {isFullscreen ? <Minimize2 size={24} /> : <Maximize2 size={24} />}
@@ -356,7 +356,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
           {/* Barra de progresso */}
           <div className="absolute top-0 left-0 right-0 h-0.5 bg-gray-800/50">
             <div 
-              className="h-full bg-gradient-to-r from-teal-500 via-teal-400 to-teal-500 transition-all duration-300 ease-out"
+              className="h-full bg-gradient-to-r from-blue-500 via-blue-500 to-blue-500 transition-all duration-300 ease-out"
               style={{ width: `${progressPercentage}%` }}
             ></div>
           </div>
@@ -371,7 +371,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                   disabled={!canGoPrevious}
                   className={`p-2 rounded-lg transition-colors duration-200 ${
                     canGoPrevious
-                      ? 'bg-gray-800/50 active:bg-teal-500/20 text-gray-300 active:text-teal-500'
+                      ? 'bg-gray-800/50 active:bg-blue-500/20 text-gray-300 active:text-blue-500'
                       : 'bg-gray-800/30 text-gray-500 opacity-50'
                   }`}
                   aria-label="Voltar"
@@ -383,7 +383,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
               <button
                 type="button"
                 onClick={handlePlayClick}
-                className={`rounded-lg bg-gray-800/50 active:bg-teal-500/20 text-gray-300 active:text-teal-500 transition-colors duration-200 ${
+                className={`rounded-lg bg-gray-800/50 active:bg-blue-500/20 text-gray-300 active:text-blue-500 transition-colors duration-200 ${
                   currentSlide === null ? 'p-2' : 'px-3 py-2'
                 }`}
                 aria-label={currentSlide === null ? "Iniciar apresentação" : "Voltar para home"}
@@ -402,7 +402,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                   disabled={!canGoNext}
                   className={`p-2 rounded-lg transition-colors duration-200 ${
                     canGoNext
-                      ? 'bg-gray-800/50 active:bg-teal-500/20 text-gray-300 active:text-teal-500'
+                      ? 'bg-gray-800/50 active:bg-blue-500/20 text-gray-300 active:text-blue-500'
                       : 'bg-gray-800/30 text-gray-500 opacity-50'
                   }`}
                   aria-label="Avançar"
@@ -416,7 +416,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
             <button
               type="button"
               onClick={toggleMobileMenu}
-              className="p-2 rounded-lg bg-gray-800/50 active:bg-teal-500/20 text-gray-300 active:text-teal-500 transition-colors duration-200"
+              className="p-2 rounded-lg bg-gray-800/50 active:bg-blue-500/20 text-gray-300 active:text-blue-500 transition-colors duration-200"
               aria-label="Menu"
             >
               {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
@@ -453,7 +453,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                 <button
                   type="button"
                   onClick={() => setIsZoomPopupOpen(!isZoomPopupOpen)}
-                  className="p-2 rounded-lg bg-gray-800/50 active:bg-teal-500/20 text-gray-300 active:text-teal-500 transition-colors duration-200"
+                  className="p-2 rounded-lg bg-gray-800/50 active:bg-blue-500/20 text-gray-300 active:text-blue-500 transition-colors duration-200"
                   aria-label="Zoom"
                 >
                   <ZoomIn size={20} />
@@ -471,7 +471,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
               <button
                 type="button"
                 onClick={toggleTimer}
-                className="p-2 rounded-lg bg-gray-800/50 active:bg-teal-500/20 text-gray-300 active:text-teal-500 transition-colors duration-200"
+                className="p-2 rounded-lg bg-gray-800/50 active:bg-blue-500/20 text-gray-300 active:text-blue-500 transition-colors duration-200"
                 aria-label="Cronômetro"
               >
                 <TimerIcon size={20} />
@@ -483,7 +483,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                 <button
                   type="button"
                   onClick={() => setIsKeyboardPopupOpen(!isKeyboardPopupOpen)}
-                  className="p-2 rounded-lg bg-gray-800/50 active:bg-teal-500/20 text-gray-300 active:text-teal-500 transition-colors duration-200"
+                  className="p-2 rounded-lg bg-gray-800/50 active:bg-blue-500/20 text-gray-300 active:text-blue-500 transition-colors duration-200"
                   aria-label="Teclado"
                 >
                   <Keyboard size={20} />
@@ -504,7 +504,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
                 type="button"
                 name="sideviewbutton"
                 onClick={toggleView}
-                className="p-2 rounded-lg bg-gray-800/50 active:bg-teal-500/20 text-gray-300 active:text-teal-500 transition-colors duration-200"
+                className="p-2 rounded-lg bg-gray-800/50 active:bg-blue-500/20 text-gray-300 active:text-blue-500 transition-colors duration-200"
                 aria-label={isMinimized ? "Fechar miniaturas" : "Abrir miniaturas"}
               >
                 <GalleryVertical size={20} />
@@ -515,7 +515,7 @@ const FooterControls = ({ toggleFullscreen, toggleQRCodeRef }) => {
               <button
                 type="button"
                 onClick={() => toggleFullscreen?.()}
-                className="p-2 rounded-lg bg-gray-800/50 active:bg-teal-500/20 text-gray-300 active:text-teal-500 transition-colors duration-200"
+                className="p-2 rounded-lg bg-gray-800/50 active:bg-blue-500/20 text-gray-300 active:text-blue-500 transition-colors duration-200"
                 aria-label={isFullscreen ? "Sair do modo tela cheia" : "Apresentar em tela cheia"}
               >
                 {isFullscreen ? <Minimize2 size={20} /> : <Maximize2 size={20} />}

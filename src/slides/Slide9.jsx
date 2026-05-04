@@ -1,35 +1,42 @@
 import React from 'react';
 import TitleHeader from '../styles/structure/TitleHeader';
-import BoxIconTitle from '../styles/structure/BoxIconTitle';
-import SlideIn from '../styles/animations/SlideIn';
-import { BarChart2 } from 'lucide-react';
-
-const items = [
-  'Mapeamento dos tipos de demanda recebidas (lançamentos, comitê, ajustes e melhorias).',
-  'Levantamento da capacidade atual do núcleo (tempo, pessoas e ferramentas).',
-  'Criação de uma base de projeção para tomada de decisão: absorver demanda, priorizar ou escalar equipe/tecnologia.',
-];
+import BigBox from '../styles/structure/BigBox';
+import FadeIn from '../styles/animations/FadeIn';
+import BoxIcon from '../styles/structure/BoxIcon';
+import { Quote } from 'lucide-react';
 
 const Slide9 = () => {
+  const frases = [
+    '“Pelo que você me falou, esse aqui é o ideal…”',
+    '“Esse resolve exatamente o que você precisa…”',
+    '“Esse aqui vai evitar problema na sua obra…”',
+  ];
+
   return (
-    <div className="w-full h-full relative overflow-hidden bg-transparent text-white p-4 md:p-12" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-      <div className="flex-1 flex flex-col items-center justify-center relative z-10 w-full max-w-3xl mx-auto overflow-y-auto py-4 md:py-0">
-        <div className="w-full flex justify-center mb-6 md:mb-8">
-          <TitleHeader title="Etapa 2" />
-        </div>
-        <SlideIn direction="up" className="w-full">
-          <div className="flex justify-center mb-4 md:mb-6">
-            <BoxIconTitle icon={BarChart2} title="Aplicação de indicadores de capacidade produtiva" iconColor="text-white" iconBgColor="bg-teal-600" iconSize={36} iconSizeMobile={30} />
-          </div>
-          <div className="space-y-4">
-            {items.map((text, i) => (
-              <SlideIn key={i} direction="left" delay={200 + i * 100} className="flex items-center gap-3 md:gap-4 p-3 md:p-4 rounded-2xl bg-white/5 border-l-4 border-l-teal-500 hover:bg-white/10 transition-colors">
-                <span className="w-6 h-6 md:w-8 md:h-8 rounded-full bg-teal-500/30 flex items-center justify-center text-teal-300 font-bold text-sm flex-shrink-0">{i + 1}</span>
-                <p className="text-sm md:text-lg font-light text-gray-200">{text}</p>
-              </SlideIn>
+    <div
+      className="w-full h-full relative overflow-hidden bg-transparent text-white p-4 md:p-12"
+      style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}
+    >
+      <TitleHeader title="TRANSIÇÃO PARA O FECHAMENTO" hasBg={true} />
+      <div className="overflow-y-auto w-full flex items-center justify-center py-4 md:py-0 flex-1">
+        <FadeIn duration={800} className="relative z-10 w-full max-w-4xl px-4 flex flex-col gap-6">
+          <p className="text-center text-sm md:text-lg uppercase tracking-widest text-blue-300/90 font-medium">
+            Frases que levam ao fechamento:
+          </p>
+          <div className="grid grid-cols-1 gap-6">
+            {frases.map((frase, index) => (
+              <BigBox key={index} className="p-8 flex items-start gap-6 border-blue-500/30 bg-blue-900/10 hover:bg-blue-900/20 transition-all group">
+                <BoxIcon icon={Quote} size={50} bgColor="bg-blue-500/20" iconColor="text-blue-400" rounded="full" className="group-hover:scale-110 transition-transform" />
+                <p className="text-xl md:text-3xl font-light text-gray-100 italic leading-relaxed">
+                  {frase}
+                </p>
+              </BigBox>
             ))}
           </div>
-        </SlideIn>
+          <p className="text-center text-base md:text-xl font-light text-blue-100/90 leading-relaxed pt-2">
+            Você cria segurança antes de fechar
+          </p>
+        </FadeIn>
       </div>
     </div>
   );

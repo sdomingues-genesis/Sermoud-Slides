@@ -3,8 +3,8 @@ import { Circle } from 'lucide-react';
 const BoxIcon = ({ 
   icon: Icon = Circle, 
   size = 64, 
-  bgColor = 'bg-teal-500/20', 
-  iconColor = 'text-teal-500',
+  bgColor = 'bg-blue-500/20', 
+  iconColor = 'text-blue-500',
   rounded = 'rounded-xl',
   className = ''
 }) => {

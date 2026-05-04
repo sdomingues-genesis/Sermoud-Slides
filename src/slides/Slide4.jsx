@@ -1,29 +1,39 @@
 import React from 'react';
 import TitleHeader from '../styles/structure/TitleHeader';
-import BoxIconTitle from '../styles/structure/BoxIconTitle';
 import BigBox from '../styles/structure/BigBox';
 import FadeIn from '../styles/animations/FadeIn';
-import { Compass } from 'lucide-react';
+import BoxTopIcon from '../styles/structure/BoxTopIcon';
+import { AlertTriangle, CheckCircle2 } from 'lucide-react';
 
 const Slide4 = () => {
   return (
-    <div className="w-full h-full relative overflow-hidden bg-transparent text-white p-4 md:p-12" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-
-      <TitleHeader title="Visão de Contribuição" />
-
+    <div
+      className="w-full h-full relative overflow-hidden bg-transparent text-white p-4 md:p-12"
+      style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}
+    >
+      <TitleHeader title="O ERRO MAIS COMUM" hasBg={true} boxBgColor="bg-red-900/60" />
       <div className="overflow-y-auto w-full flex items-center justify-center py-4 md:py-0 flex-1">
         <FadeIn duration={800} className="relative z-10 w-full max-w-3xl px-4">
-          <BigBox className="p-6 md:p-10">
-            <div className="flex flex-col items-center text-center mb-6">
-              <BoxIconTitle icon={Compass} title="Compromisso com a empresa" iconSize={40} iconSizeMobile={32} iconColor="text-white" iconBgColor="bg-teal-600" className="mb-6" />
-            </div>
-            <p className="text-sm md:text-lg lg:text-xl font-light text-gray-200 leading-relaxed mb-4 md:mb-6">
-              Este plano reflete o compromisso com a empresa não apenas na execução operacional, mas na estruturação de um crescimento sustentável e organizado.
-            </p>
-            <p className="text-sm md:text-lg lg:text-xl font-light text-gray-200 leading-relaxed">
-              Busca alinhar tráfego, tecnologia e processos às demandas reais do negócio, ao mesmo tempo em que desenvolve liderança, visão estratégica, autonomia do time e excelência técnica dentro do núcleo.
-            </p>
-          </BigBox>
+          <BoxTopIcon 
+            icon={AlertTriangle}
+            iconBgColor="bg-red-600"
+            boxBgColor="bg-red-900/20"
+            title="O Vendedor Passivo"
+            description={
+              <div className="space-y-4">
+                <div className="flex flex-wrap justify-center gap-4">
+                  <span className="px-4 py-2 bg-white/5 rounded-full border border-white/10">Explica tudo</span>
+                  <span className="px-4 py-2 bg-white/5 rounded-full border border-white/10">Mostra opções</span>
+                  <span className="px-4 py-2 bg-white/5 rounded-full border border-white/10">Atende bem</span>
+                </div>
+                <p className="text-xl font-bold text-red-400 mt-6">E espera o cliente decidir sozinho</p>
+                <div className="mt-8 p-4 bg-blue-500/10 border border-blue-500/30 rounded-2xl flex items-center gap-4">
+                  <CheckCircle2 className="text-blue-400 flex-shrink-0" size={24} />
+                  <p className="text-lg text-blue-200 text-left">Cliente não decide por segurança — ele precisa de direção</p>
+                </div>
+              </div>
+            }
+          />
         </FadeIn>
       </div>
     </div>

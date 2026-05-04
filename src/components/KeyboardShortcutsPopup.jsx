@@ -140,7 +140,7 @@ const KeyboardShortcutsPopup = ({ isOpen, onClose, isFooterVisible, toggleView, 
             <button
               type="button"
               onClick={shortcut.onClick}
-              className="w-full px-4 py-3 flex items-center gap-3 text-left text-gray-300 hover:bg-teal-500/20 hover:text-teal-500 transition-colors duration-200"
+              className="w-full px-4 py-3 flex items-center gap-3 text-left text-gray-300 hover:bg-blue-500/20 hover:text-blue-500 transition-colors duration-200"
             >
               <Icon size={18} />
               <span className="flex-1 text-sm">{shortcut.name}</span>

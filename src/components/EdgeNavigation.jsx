@@ -59,8 +59,8 @@ const EdgeNavigation = () => {
         onMouseLeave={() => setIsLeftHovered(false)}
       >
         <div className="h-full flex items-center justify-start pl-8">
-          <div className="bg-black/60 backdrop-blur-sm rounded-r-full px-6 py-4 border-r-2 border-teal-500/50 hover:border-teal-500 transition-colors duration-200 cursor-pointer">
-            <ChevronLeft size={32} className="text-teal-500" />
+          <div className="bg-black/60 backdrop-blur-sm rounded-r-full px-6 py-4 border-r-2 border-blue-500/50 hover:border-blue-500 transition-colors duration-200 cursor-pointer">
+            <ChevronLeft size={32} className="text-blue-500" />
           </div>
         </div>
       </div>
@@ -75,8 +75,8 @@ const EdgeNavigation = () => {
         onMouseLeave={() => setIsRightHovered(false)}
       >
         <div className="h-full flex items-center justify-end pr-8">
-          <div className="bg-black/60 backdrop-blur-sm rounded-l-full px-6 py-4 border-l-2 border-teal-500/50 hover:border-teal-500 transition-colors duration-200 cursor-pointer">
-            <ChevronRight size={32} className="text-teal-500" />
+          <div className="bg-black/60 backdrop-blur-sm rounded-l-full px-6 py-4 border-l-2 border-blue-500/50 hover:border-blue-500 transition-colors duration-200 cursor-pointer">
+            <ChevronRight size={32} className="text-blue-500" />
           </div>
         </div>
       </div>

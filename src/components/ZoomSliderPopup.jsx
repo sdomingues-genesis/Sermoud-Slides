@@ -112,7 +112,7 @@ const ZoomSliderPopup = ({ isOpen, onClose, isFooterVisible, isMobile = false })
               </div>
               
               <div className="flex items-center justify-between mb-1">
-                <span className="text-teal-500 text-sm font-semibold">{localZoom}%</span>
+                <span className="text-blue-500 text-sm font-semibold">{localZoom}%</span>
               </div>
               
               <div className="relative">
@@ -125,14 +125,14 @@ const ZoomSliderPopup = ({ isOpen, onClose, isFooterVisible, isMobile = false })
                   onChange={handleSliderChange}
                   className="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer slider"
                   style={{
-                    background: `linear-gradient(to right, #14b8a6 0%, #14b8a6 ${((localZoom - 50) / 100) * 100}%, #374151 ${((localZoom - 50) / 100) * 100}%, #374151 100%)`,
+                    background: `linear-gradient(to right, #3b82f6 0%, #3b82f6 ${((localZoom - 50) / 100) * 100}%, #374151 ${((localZoom - 50) / 100) * 100}%, #374151 100%)`,
                   }}
                 />
               </div>
               
               <div className="flex justify-between text-xs text-gray-400">
                 <span>50%</span>
-                <span className="text-teal-500 font-medium">100%</span>
+                <span className="text-blue-500 font-medium">100%</span>
                 <span>150%</span>
               </div>
               
@@ -142,7 +142,7 @@ const ZoomSliderPopup = ({ isOpen, onClose, isFooterVisible, isMobile = false })
                   resetZoom();
                   onClose();
                 }}
-                className="w-full mt-3 px-4 py-2 bg-teal-500/20 hover:bg-teal-500/30 text-teal-500 rounded-lg transition-colors duration-200 flex items-center justify-center gap-2 text-sm font-medium"
+                className="w-full mt-3 px-4 py-2 bg-blue-500/20 hover:bg-blue-500/30 text-blue-500 rounded-lg transition-colors duration-200 flex items-center justify-center gap-2 text-sm font-medium"
               >
                 <RotateCcw size={16} />
                 <span>Resetar Zoom</span>
@@ -166,7 +166,7 @@ const ZoomSliderPopup = ({ isOpen, onClose, isFooterVisible, isMobile = false })
       <div className="space-y-3">
         <div className="flex items-center justify-between">
           <span className="text-gray-300 text-sm font-medium">Zoom</span>
-          <span className="text-teal-500 text-sm font-semibold">{localZoom}%</span>
+          <span className="text-blue-500 text-sm font-semibold">{localZoom}%</span>
         </div>
         
         <div className="relative">
@@ -179,14 +179,14 @@ const ZoomSliderPopup = ({ isOpen, onClose, isFooterVisible, isMobile = false })
             onChange={handleSliderChange}
             className="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer slider"
             style={{
-              background: `linear-gradient(to right, #14b8a6 0%, #14b8a6 ${((localZoom - 50) / 100) * 100}%, #374151 ${((localZoom - 50) / 100) * 100}%, #374151 100%)`,
+              background: `linear-gradient(to right, #3b82f6 0%, #3b82f6 ${((localZoom - 50) / 100) * 100}%, #374151 ${((localZoom - 50) / 100) * 100}%, #374151 100%)`,
             }}
           />
         </div>
         
         <div className="flex justify-between text-xs text-gray-400">
           <span>50%</span>
-          <span className="text-teal-500 font-medium">100%</span>
+          <span className="text-blue-500 font-medium">100%</span>
           <span>150%</span>
         </div>
         
@@ -196,7 +196,7 @@ const ZoomSliderPopup = ({ isOpen, onClose, isFooterVisible, isMobile = false })
             resetZoom();
             onClose();
           }}
-          className="w-full mt-3 px-4 py-2 bg-teal-500/20 hover:bg-teal-500/30 text-teal-500 rounded-lg transition-colors duration-200 flex items-center justify-center gap-2 text-sm font-medium"
+          className="w-full mt-3 px-4 py-2 bg-blue-500/20 hover:bg-blue-500/30 text-blue-500 rounded-lg transition-colors duration-200 flex items-center justify-center gap-2 text-sm font-medium"
         >
           <RotateCcw size={16} />
           <span>Resetar Zoom</span>

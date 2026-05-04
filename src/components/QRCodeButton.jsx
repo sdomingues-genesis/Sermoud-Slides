@@ -180,7 +180,7 @@ const QRCodeButton = ({ isFooterVisible, isOpen: controlledIsOpen, onToggle, isM
           ref={buttonRef}
           type="button"
           onClick={() => setIsOpen(!isOpen)}
-          className={`${isMobile ? 'p-2' : 'p-3'} rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors duration-200`}
+          className={`${isMobile ? 'p-2' : 'p-3'} rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors duration-200`}
           aria-label="QR Code da apresentação"
         >
           <QrCode size={isMobile ? 20 : 24} />
@@ -238,7 +238,7 @@ const QRCodeButton = ({ isFooterVisible, isOpen: controlledIsOpen, onToggle, isM
               <div className="flex gap-2">
                 <button
                   onClick={handleCopy}
-                  className="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-teal-500 hover:bg-teal-600 text-white rounded-lg transition-colors text-sm font-medium"
+                  className="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-blue-500 hover:bg-blue-500 text-white rounded-lg transition-colors text-sm font-medium"
                 >
                   {copied ? (
                     <>
@@ -254,7 +254,7 @@ const QRCodeButton = ({ isFooterVisible, isOpen: controlledIsOpen, onToggle, isM
                 </button>
                 <button
                   onClick={handleExport}
-                  className="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-teal-500 hover:bg-teal-600 text-white rounded-lg transition-colors text-sm font-medium"
+                  className="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-blue-500 hover:bg-blue-500 text-white rounded-lg transition-colors text-sm font-medium"
                 >
                   <Download size={16} />
                   <span>Exportar</span>
@@ -332,7 +332,7 @@ const QRCodeButton = ({ isFooterVisible, isOpen: controlledIsOpen, onToggle, isM
                 <div className="flex gap-2">
                   <button
                     onClick={handleCopy}
-                    className="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-teal-500 hover:bg-teal-600 text-white rounded-lg transition-colors text-sm font-medium"
+                    className="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-blue-500 hover:bg-blue-500 text-white rounded-lg transition-colors text-sm font-medium"
                   >
                     {copied ? (
                       <>
@@ -348,7 +348,7 @@ const QRCodeButton = ({ isFooterVisible, isOpen: controlledIsOpen, onToggle, isM
                   </button>
                   <button
                     onClick={handleExport}
-                    className="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-teal-500 hover:bg-teal-600 text-white rounded-lg transition-colors text-sm font-medium"
+                    className="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-blue-500 hover:bg-blue-500 text-white rounded-lg transition-colors text-sm font-medium"
                   >
                     <Download size={16} />
                     <span>Exportar</span>

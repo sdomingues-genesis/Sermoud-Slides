@@ -3,8 +3,8 @@ import React from 'react';
 const BoxTopImage = ({
   imageUrl = 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=200&h=200&fit=crop',
   imageSize = 96,
-  imageBgColor = 'bg-teal-600',
-  boxBgColor = 'bg-teal-700',
+  imageBgColor = 'bg-blue-500',
+  boxBgColor = 'bg-blue-500',
   title = 'Título',
   description = 'Descrição',
   titleColor = 'text-white',
@@ -51,7 +51,7 @@ const BoxTopImage = ({
 
       {/* BigBox com cor 100% (sem transparência) */}
       <div
-        className={`${boxBgColor} rounded-3xl border border-teal-500 w-full transition-all duration-200 ${isClickable ? 'group-hover:border-teal-400 group-hover:ring-2 group-hover:ring-teal-400/50 group-hover:scale-[1.02]' : ''}`}
+        className={`${boxBgColor} rounded-3xl border border-blue-500 w-full transition-all duration-200 ${isClickable ? 'group-hover:border-blue-500 group-hover:ring-2 group-hover:ring-blue-500/50 group-hover:scale-[1.02]' : ''}`}
       >
         {/* Spacer relative to image size. Mobile = 70px/2 + 24 = 59px. Desktop = var/2 + 24 */}
         <div style={{ paddingTop: 'calc(var(--img-size, 96px) * 0.5 + 24px)' }} className="hidden md:block"></div>

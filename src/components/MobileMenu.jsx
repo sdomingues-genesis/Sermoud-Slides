@@ -72,7 +72,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors duration-200"
+        className="p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors duration-200"
         aria-label="Menu"
       >
         {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -96,7 +96,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
               <button
                 type="button"
                 onClick={() => setIsOpen(false)}
-                className="p-2 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors"
+                className="p-2 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors"
               >
                 <X size={20} />
               </button>
@@ -113,7 +113,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
                     disabled={!canGoPrevious}
                     className={`flex-1 p-3 rounded-lg transition-colors ${
                       canGoPrevious
-                        ? 'bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500'
+                        ? 'bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500'
                         : 'bg-gray-800/30 text-gray-500 cursor-not-allowed opacity-50'
                     }`}
                   >
@@ -122,7 +122,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
                   <button
                     type="button"
                     onClick={handlePlayClick}
-                    className="flex-1 p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors"
+                    className="flex-1 p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors"
                   >
                     <span className="text-sm">{currentSlide}/{totalSlides}</span>
                   </button>
@@ -132,7 +132,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
                     disabled={!canGoNext}
                     className={`flex-1 p-3 rounded-lg transition-colors ${
                       canGoNext
-                        ? 'bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500'
+                        ? 'bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500'
                         : 'bg-gray-800/30 text-gray-500 cursor-not-allowed opacity-50'
                     }`}
                   >
@@ -148,7 +148,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
                 <button
                   type="button"
                   onClick={handlePlayClick}
-                  className="w-full p-4 rounded-lg bg-teal-500/20 hover:bg-teal-500/30 text-teal-300 hover:text-teal-200 transition-colors flex items-center justify-center gap-2"
+                  className="w-full p-4 rounded-lg bg-blue-500/20 hover:bg-blue-500/30 text-blue-500 hover:text-blue-500 transition-colors flex items-center justify-center gap-2"
                 >
                   <Play size={20} />
                   <span>Iniciar Apresentação</span>
@@ -164,7 +164,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
                 <button
                   type="button"
                   onClick={() => setIsZoomPopupOpen(!isZoomPopupOpen)}
-                  className="w-full p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors flex items-center gap-3"
+                  className="w-full p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors flex items-center gap-3"
                 >
                   <ZoomIn size={20} />
                   <span>Zoom ({zoomLevel}%)</span>
@@ -179,7 +179,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
               <button
                 type="button"
                 onClick={toggleTimer}
-                className="w-full p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors flex items-center gap-3"
+                className="w-full p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors flex items-center gap-3"
               >
                 <TimerIcon size={20} />
                 <span>{isTimerVisible ? 'Ocultar' : 'Mostrar'} Cronômetro</span>
@@ -189,7 +189,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
                 <button
                   type="button"
                   onClick={() => setIsKeyboardPopupOpen(!isKeyboardPopupOpen)}
-                  className="w-full p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors flex items-center gap-3"
+                  className="w-full p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors flex items-center gap-3"
                 >
                   <Keyboard size={20} />
                   <span>Atalhos de Teclado</span>
@@ -207,7 +207,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
               <button
                 type="button"
                 onClick={toggleView}
-                className="w-full p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors flex items-center gap-3"
+                className="w-full p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors flex items-center gap-3"
               >
                 <GalleryVertical size={20} />
                 <span>{isMinimized ? 'Mostrar' : 'Fechar'} Miniaturas</span>
@@ -216,7 +216,7 @@ const MobileMenu = ({ toggleFullscreen, toggleQRCodeRef, isFooterVisible }) => {
               <button
                 type="button"
                 onClick={() => toggleFullscreen?.()}
-                className="w-full p-3 rounded-lg bg-gray-800/50 hover:bg-teal-500/20 text-gray-300 hover:text-teal-500 transition-colors flex items-center gap-3"
+                className="w-full p-3 rounded-lg bg-gray-800/50 hover:bg-blue-500/20 text-gray-300 hover:text-blue-500 transition-colors flex items-center gap-3"
               >
                 {isFullscreen ? <Minimize2 size={20} /> : <Maximize2 size={20} />}
                 <span>{isFullscreen ? 'Sair' : 'Entrar'} em Tela Cheia</span>

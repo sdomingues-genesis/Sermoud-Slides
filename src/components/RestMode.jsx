@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { useEffects } from '../context/EffectsContext';
+import { REST_GIF_URL } from '../assets/branding';
 
 const RestMode = () => {
   const { toggleRestMode } = useEffects();
@@ -33,8 +34,8 @@ const RestMode = () => {
   return (
     <div className="fixed inset-0 bg-black z-[200] flex items-center justify-center">
       <img
-        src="https://i.postimg.cc/kgtJHx6x/gif-logo-ge.gif"
-        alt="Logo Genesis"
+        src={REST_GIF_URL}
+        alt="Modo descanso"
         className="max-w-[400px] max-h-[400px] object-contain"
       />
     </div>

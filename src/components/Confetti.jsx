@@ -20,7 +20,7 @@ const Confetti = ({ trigger }) => {
     const randomY = margin + Math.random() * (canvas.height - 2 * margin);
     
     const confettiCount = 150;
-    const colors = ['#14b8a6', '#0d9488', '#5eead4', '#2dd4bf', '#99f6e4'];
+    const colors = ['#3b82f6', '#2563eb', '#93c5fd', '#60a5fa', '#bfdbfe'];
 
     // Cria novas partículas a partir do ponto aleatório
     const newConfetti = [];

@@ -17,7 +17,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Scrollbar moderno teal-500 */
+/* Scrollbar moderno blue-500 */
 .custom-scrollbar::-webkit-scrollbar {
   width: 8px;
 }
@@ -28,19 +28,19 @@ body {
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background: #14b8a6;
+  background: #3b82f6;
   border-radius: 10px;
   transition: background 0.2s ease;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: #0d9488;
+  background: #2563eb;
 }
 
 /* Firefox */
 .custom-scrollbar {
   scrollbar-width: thin;
-  scrollbar-color: #14b8a6 rgba(17, 24, 39, 0.5);
+  scrollbar-color: #3b82f6 rgba(17, 24, 39, 0.5);
 }
 
 /* Slider personalizado */
@@ -55,14 +55,14 @@ input[type="range"].slider::-webkit-slider-thumb {
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: #14b8a6;
+  background: #3b82f6;
   cursor: pointer;
-  border: 2px solid #0d9488;
+  border: 2px solid #2563eb;
   transition: all 0.2s ease;
 }
 
 input[type="range"].slider::-webkit-slider-thumb:hover {
-  background: #0d9488;
+  background: #2563eb;
   transform: scale(1.1);
 }
 
@@ -70,14 +70,14 @@ input[type="range"].slider::-moz-range-thumb {
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: #14b8a6;
+  background: #3b82f6;
   cursor: pointer;
-  border: 2px solid #0d9488;
+  border: 2px solid #2563eb;
   transition: all 0.2s ease;
 }
 
 input[type="range"].slider::-moz-range-thumb:hover {
-  background: #0d9488;
+  background: #2563eb;
   transform: scale(1.1);
 }
 
